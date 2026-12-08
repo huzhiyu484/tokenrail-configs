@@ -1,0 +1,27 @@
+# Cline & Roo Code Configuration for TokenRail
+
+Run **Cline** or **Roo Code** in VS Code with native Anthropic prompt caching (`/v1/messages`) or OpenAI-compatible (`/v1`) endpoints through [TokenRail](https://tokenrail.org).
+
+## Option A: Native Anthropic Provider (Recommended for Claude Sonnet 5.5 / Opus 5.5)
+
+1. Open **Cline / Roo Code** Settings -> **API Provider** -> select **`Anthropic`**.
+2. Check **Use custom base URL** and enter:
+   ```text
+   https://tokenrail.org
+   ```
+   *(Do NOT append `/v1` for the native Anthropic provider.)*
+3. Paste your TokenRail API key (`sk-...`).
+4. Select `claude-sonnet-5-5` (from `$0.30/$1.50` per 1M in `claude-eco`) or `claude-opus-5-5` (from `$0.60/$3.00` in `claude-pro`).
+
+## Option B: OpenAI-Compatible Provider (GPT-6.2 / Gemini 4 Per-Call / DeepSeek V4)
+
+1. Open Settings -> **API Provider** -> select **`OpenAI Compatible`**.
+2. **Base URL:** `https://tokenrail.org/v1`
+3. **API Key:** your TokenRail key (`sk-...`)
+4. **Model ID:**
+   - `gpt-6.2-sol` (`$0.10 / $0.50` per 1M in `gpt-plus`; server-side Fast included in `gpt-pro`+)
+   - `gemini-4-carbon-percall` (flat `$0.006–$0.032` per request even on 200k+ token workspaces)
+
+- Full interactive docs: https://tokenrail.org/about
+- Claude Code & Codex guide: https://tokenrail.org/guides/claude-code
+- Russia no-VPN guide (RU): https://tokenrail.org/guides/russia-api
