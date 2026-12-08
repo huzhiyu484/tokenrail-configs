@@ -32,7 +32,9 @@ Official ready-to-use configuration templates for **[TokenRail](https://tokenrai
 - [`cursor/README.md`](cursor/README.md) — Custom OpenAI Base URL setup for Cursor IDE
 - [`opencode/opencode.json`](opencode/opencode.json) — Dual OpenAI + Anthropic provider config for OpenCode
 - [`sillytavern/TokenRail-AntiTruncation-Preset.json`](sillytavern/TokenRail-AntiTruncation-Preset.json) — 1-click importable SillyTavern preset tuned for flat per-call long-context models (`gemini-4-carbon-antitrunc-percall`)
+- [`tools/verify-gateway.py`](tools/verify-gateway.py) — Zero-dependency neutral Python auditor to verify `/v1/models`, hidden prompt-token inflation, SSE TTFT, and Anthropic `/v1/messages` prompt caching on any gateway
 - [`README.ru.md`](README.ru.md) — Full Russian quick-start & pricing guide (94–130 ms from Russia without VPN)
+- **OpenRouter Comparison & Context Cost Calculator:** https://tokenrail.org/compare/openrouter
 
 ---
 
