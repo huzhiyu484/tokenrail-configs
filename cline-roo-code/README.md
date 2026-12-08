@@ -11,7 +11,7 @@ Run **Cline** or **Roo Code** in VS Code with native Anthropic prompt caching (`
    ```
    *(Do NOT append `/v1` for the native Anthropic provider.)*
 3. Paste your TokenRail API key (`sk-...`).
-4. Select `claude-sonnet-5-5` (from `$0.30/$1.50` per 1M in `claude-eco`) or `claude-opus-5-5` (from `$0.60/$3.00` in `claude-pro`).
+4. Select `claude-sonnet-5-5` (`$0.30/$1.50` per 1M in `claude-eco`, `$0.44/$2.20` in `claude-pro`) or `claude-opus-5-5` (`$0.60/$3.00` in `claude-eco`, `$0.88/$4.40` in `claude-pro`).
 
 ## Option B: OpenAI-Compatible Provider (GPT-6.2 / Gemini 4 Per-Call / DeepSeek V4)
 
@@ -20,7 +20,7 @@ Run **Cline** or **Roo Code** in VS Code with native Anthropic prompt caching (`
 3. **API Key:** your TokenRail key (`sk-...`)
 4. **Model ID:**
    - `gpt-6.2-sol` (`$0.10 / $0.50` per 1M in `gpt-plus`; server-side Fast included in `gpt-pro`+)
-   - `gemini-4-carbon-percall` (flat `$0.006–$0.032` per request even on 200k+ token workspaces)
+   - `gemini-4-hydrogen-percall` (`$0.018` flat/req) or `gemini-4-carbon-percall` (`$0.028` flat/req, up to 1M context)
 
 - Full interactive docs: https://tokenrail.org/about
 - Claude Code & Codex guide: https://tokenrail.org/guides/claude-code
