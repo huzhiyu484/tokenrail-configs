@@ -26,10 +26,10 @@
 |---|---|---|
 | `gpt-plus (0.05x)` | `gpt-6.2-sol` | `$0.10 / $0.50` за 1M токенов |
 | `gpt-pro (0.10x)` | `gpt-6.2-sol` (серверный Fast уже включён) | `$0.20 / $1.00` за 1M токенов |
-| `claude-eco (0.15x)` | `claude-sonnet-5-5` | `$0.30 / $1.50` за 1M токенов |
-| `claude-pro (0.22x)` | `claude-opus-5-5` (Extended Thinking) | `$0.60 / $3.00` за 1M токенов |
-| `per-call (0.50x)` | `gemini-4-carbon-percall` (до 1M контекста) | **Фикс `$0.006–$0.032` за запрос** |
-| `image-studio (0.50x)` | `GPT-Image 2.6`, `NovelAI 5`, `Banana 4K` | Генерация изображений и видео |
+| `claude-eco (0.15x)` | `claude-sonnet-5-5` / `claude-opus-5-5` | `$0.30/$1.50` · `$0.60/$3.00` за 1M |
+| `claude-pro (0.22x)` | `claude-sonnet-5-5` / `claude-opus-5-5` (Extended Thinking) | `$0.44/$2.20` · `$0.88/$4.40` за 1M |
+| `per-call (0.50x)` | `gemini-4-hydrogen` / `neon` / `carbon-percall` (до 1M ctx) | **Фикс `$0.018` / `$0.022` / `$0.028` за запрос** |
+| `image-studio (0.50x)` | `gpt-image-2.6`, 4K генерация и видео | Генерация изображений и видео |
 
 - **Оплата от `$0.50`** без зарубежной карты через Telegram **`@CryptoBot`** (USDT/TON/BTC без комиссии сети) и **NOWPayments** (350+ монет).
 - **`$0.10` на тест** сразу после подтверждения почты.
