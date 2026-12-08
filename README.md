@@ -4,6 +4,9 @@ Official ready-to-use configuration templates for **[TokenRail](https://tokenrai
 
 - **Website & Console:** https://tokenrail.org
 - **Full Documentation (6 Languages):** https://tokenrail.org/about
+- **Claude Code / Codex / Cline Guide:** https://tokenrail.org/guides/claude-code
+- **SillyTavern Flat Per-Call Guide:** https://tokenrail.org/guides/sillytavern
+- **Русская документация (без VPN из РФ):** [`README.ru.md`](README.ru.md) | https://tokenrail.org/guides/russia-api
 - **Official Updates Channel:** https://t.me/tokenrail_ai
 - **Support:** `support@tokenrail.org` | Telegram `@tokenrail_tim`
 
@@ -25,8 +28,11 @@ Official ready-to-use configuration templates for **[TokenRail](https://tokenrai
 
 - [`claude-code/settings.json`](claude-code/settings.json) — Native Anthropic `/v1/messages` with Prompt Caching & Extended Thinking (`claude-sonnet-5-5`, `claude-opus-5-5`, `claude-fable-5-2`)
 - [`codex/config.toml`](codex/config.toml) — Native OpenAI `/v1/responses` for `@openai/codex` (`gpt-6.2-sol`, `gpt-6.2-astra`)
+- [`cline-roo-code/README.md`](cline-roo-code/README.md) — Native Anthropic & OpenAI-compatible setup for Cline & Roo Code in VS Code
+- [`cursor/README.md`](cursor/README.md) — Custom OpenAI Base URL setup for Cursor IDE
 - [`opencode/opencode.json`](opencode/opencode.json) — Dual OpenAI + Anthropic provider config for OpenCode
 - [`sillytavern/TokenRail-AntiTruncation-Preset.json`](sillytavern/TokenRail-AntiTruncation-Preset.json) — 1-click importable SillyTavern preset tuned for flat per-call long-context models (`gemini-4-carbon-antitrunc-percall`)
+- [`README.ru.md`](README.ru.md) — Full Russian quick-start & pricing guide (94–130 ms from Russia without VPN)
 
 ---
 
