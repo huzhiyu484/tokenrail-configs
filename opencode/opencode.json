@@ -1,0 +1,30 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "tokenrail-openai": {
+      "npm": "@ai-sdk/openai",
+      "options": {
+        "baseURL": "https://tokenrail.org/v1",
+        "apiKey": "{env:TOKENRAIL_API_KEY}",
+        "setCacheKey": true
+      },
+      "models": {
+        "gpt-6.2-sol": { "name": "gpt-6.2-sol", "reasoning": true },
+        "gpt-6.2-astra": { "name": "gpt-6.2-astra", "reasoning": true },
+        "gemini-4-carbon": { "name": "gemini-4-carbon", "reasoning": true }
+      }
+    },
+    "tokenrail-anthropic": {
+      "npm": "@ai-sdk/anthropic",
+      "options": {
+        "baseURL": "https://tokenrail.org/v1",
+        "apiKey": "{env:TOKENRAIL_API_KEY}"
+      },
+      "models": {
+        "claude-sonnet-5-5": { "name": "claude-sonnet-5-5", "reasoning": true },
+        "claude-opus-5-5": { "name": "claude-opus-5-5", "reasoning": true },
+        "claude-fable-5-2": { "name": "claude-fable-5-2", "reasoning": true }
+      }
+    }
+  }
+}

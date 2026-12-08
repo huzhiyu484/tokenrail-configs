@@ -1,0 +1,23 @@
+{
+  "chat_completion_source": "custom",
+  "openai_model": "gemini-4-carbon-antitrunc-percall",
+  "custom_url": "https://tokenrail.org/v1",
+  "temperature": 0.95,
+  "top_p": 0.95,
+  "frequency_penalty": 0,
+  "presence_penalty": 0,
+  "openai_max_context": 128000,
+  "openai_max_tokens": 4096,
+  "stream_openai": true,
+  "show_thoughts": true,
+  "reasoning_effort": "medium",
+  "prompts": [
+    {
+      "identifier": "main",
+      "name": "TokenRail Anti-Truncation Main",
+      "system_prompt": true,
+      "role": "system",
+      "content": "Write vivid, coherent, unabridged responses matching the established tone and lorebook context. Never cut off mid-sentence or summarize early."
+    }
+  ]
+}

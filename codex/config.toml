@@ -1,0 +1,10 @@
+model_provider = "tokenrail"
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+disable_response_storage = true
+
+[model_providers.tokenrail]
+name = "TokenRail"
+base_url = "https://tokenrail.org/v1"
+env_key = "TOKENRAIL_API_KEY"
+wire_api = "responses"
