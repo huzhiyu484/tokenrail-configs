@@ -1,5 +1,7 @@
 # TokenRail SDK & Client Configuration Templates
 
+![TokenRail Unified AI API Gateway](assets/tokenrail-banner-en.jpg)
+
 Official ready-to-use configuration templates for **[TokenRail](https://tokenrail.org)** — Managed Cloud Developer AI Inference API Platform (OpenAI `/v1`, Anthropic `/v1/messages`, Google Gemini `/v1beta`, 113+ models).
 
 - **Website & Console:** https://tokenrail.org
