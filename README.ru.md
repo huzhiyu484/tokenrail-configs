@@ -1,5 +1,7 @@
 # TokenRail — Готовые конфиги AI API для РФ без VPN (Claude Code, Codex, Cline, Cursor, SillyTavern)
 
+![TokenRail AI API Шлюз — Тарифы и модели](assets/tokenrail-banner-ru.jpg)
+
 **[TokenRail](https://tokenrail.org)** — единая облачная AI API-платформа для разработчиков (113+ моделей в одном ключе). Работает **напрямую из России без VPN** (подтверждённый пинг 94–130 ms из Москвы и СПб, стриминг SSE без буферизации).
 
 - **Сайт и консоль:** https://tokenrail.org
