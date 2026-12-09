@@ -6,6 +6,8 @@ Official ready-to-use configuration templates for **[TokenRail](https://tokenrai
 - **Full Documentation (6 Languages):** https://tokenrail.org/about
 - **Claude Code / Codex / Cline Guide:** https://tokenrail.org/guides/claude-code
 - **SillyTavern Flat Per-Call Guide:** https://tokenrail.org/guides/sillytavern
+- **Ultra-Low-Cost Chinese Models (DeepSeek V4 / GLM 5.3–5.4 / MiniMax / Kimi):** https://tokenrail.org/guides/chinese-models
+- **Pay-As-You-Go API vs $200/mo Subscriptions (Honest Math):** https://tokenrail.org/guides/pay-as-you-go-vs-subscription
 - **Русская документация (без VPN из РФ):** [`README.ru.md`](README.ru.md) | https://tokenrail.org/guides/russia-api
 - **Official Updates Channel:** https://t.me/tokenrail_ai
 - **Support:** `support@tokenrail.org` | Telegram `@tokenrail_tim`
