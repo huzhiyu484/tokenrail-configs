@@ -2,7 +2,7 @@
 
 All notable changes to the TokenRail client configuration repository are documented here.
 
-## [1.0.0] - 2026-12-28
+## [Unreleased]
 
 ### Added
 
