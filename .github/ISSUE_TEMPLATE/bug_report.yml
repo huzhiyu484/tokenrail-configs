@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a broken template, script, or documentation step.
+title: "[Bug] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Remove API keys, account IDs, and private data before submitting.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Claude Code
+        - OpenAI Codex
+        - OpenCode
+        - Cline or Roo Code
+        - Cursor
+        - SillyTavern
+        - verify-gateway.py
+        - benchmark script
+        - Documentation only
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Client or Python version
+      placeholder: e.g. Claude Code 2.x / Python 3.12
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Include the exact command and sanitized output.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed all real API keys and private account data.
+          required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: TokenRail documentation
+    url: https://tokenrail.org/about
+    about: Setup guides, model catalog, and billing documentation.
+  - name: TokenRail support
+    url: https://t.me/tokenrail_service_bot
+    about: Account and API support bot (EN / RU).

@@ -1,5 +1,7 @@
 # TokenRail SDK & Client Configuration Templates
 
+[![Validate configs](https://github.com/huzhiyu484/tokenrail-configs/actions/workflows/validate.yml/badge.svg)](https://github.com/huzhiyu484/tokenrail-configs/actions/workflows/validate.yml) [![Latest release](https://img.shields.io/github/v/release/huzhiyu484/tokenrail-configs)](https://github.com/huzhiyu484/tokenrail-configs/releases/latest) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ![TokenRail Unified AI API Gateway](assets/tokenrail-banner-en.jpg)
 
 Official ready-to-use configuration templates for **[TokenRail](https://tokenrail.org)** — Managed Cloud Developer AI Inference API Platform (OpenAI `/v1`, Anthropic `/v1/messages`, Google Gemini `/v1beta`, 120+ models, GPT-6.3-astra).
@@ -48,6 +50,29 @@ Official ready-to-use configuration templates for **[TokenRail](https://tokenrai
 
 ---
 
+## Quick Start
+
+1. Create an API key at **https://tokenrail.org**.
+2. Clone this repository:
+   ```bash
+   git clone https://github.com/huzhiyu484/tokenrail-configs.git
+   cd tokenrail-configs
+   export TOKENRAIL_API_KEY="sk-REPLACE_WITH_YOUR_TOKENRAIL_KEY"
+   ```
+3. Merge the matching template into your existing client configuration:
+   - **Claude Code:** merge the `env` block from [`claude-code/settings.json`](claude-code/settings.json) into `~/.claude/settings.json`.
+   - **OpenAI Codex:** merge [`codex/config.toml`](codex/config.toml) into `~/.codex/config.toml`.
+   - **OpenCode:** merge [`opencode/opencode.json`](opencode/opencode.json) into your OpenCode config.
+   - **Cline / Roo Code / Cursor / SillyTavern:** follow the dedicated guides below.
+4. Verify the key and catalog with the neutral auditor:
+   ```bash
+   python3 tools/verify-gateway.py --base-url https://tokenrail.org --api-key "$TOKENRAIL_API_KEY"
+   ```
+
+> Never commit a real key. All files in this repository contain placeholders only.
+
+---
+
 ## Included Templates
 
 - [`claude-code/settings.json`](claude-code/settings.json) — Native Anthropic `/v1/messages` with Prompt Caching & Extended Thinking (`claude-sonnet-5-5`, `claude-opus-5-5`, `claude-fable-5-2`)
@@ -68,3 +93,19 @@ Official ready-to-use configuration templates for **[TokenRail](https://tokenrai
 - Работает **без VPN из РФ** (типичный TCP RTT 43–48 ms из Москвы/СПб по замерам 28.12.2026; HTTPS-запрос 124–147 ms; SSE без буферизации).
 - Один API-ключ для 120+ моделей (`GPT-6.3-astra`, `GPT-6.2`, `Claude Opus 5.5 / Fable 5.2`, `Gemini 4 Carbon`, `Grok 4.7`, `DeepSeek V4`) с потокенным и фиксированным `per-call` биллингом.
 - Подробные инструкции по CC Switch, Claude Code, Codex, Antigravity, SillyTavern и генерации изображений: https://tokenrail.org/about
+
+---
+
+## Validation and Contributing
+
+Run the repository checker before opening a pull request:
+
+```bash
+python scripts/validate_repo.py
+```
+
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for contribution rules and [`SECURITY.md`](SECURITY.md) for private vulnerability reporting. Never paste a real API key into an issue or pull request.
+
+## License
+
+MIT License. See [`LICENSE`](LICENSE).

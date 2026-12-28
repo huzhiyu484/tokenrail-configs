@@ -1,5 +1,7 @@
 # TokenRail — Готовые конфиги AI API для РФ без VPN (Claude Code, Codex, Cline, Cursor, SillyTavern)
 
+[![Validate configs](https://github.com/huzhiyu484/tokenrail-configs/actions/workflows/validate.yml/badge.svg)](https://github.com/huzhiyu484/tokenrail-configs/actions/workflows/validate.yml) [![Latest release](https://img.shields.io/github/v/release/huzhiyu484/tokenrail-configs)](https://github.com/huzhiyu484/tokenrail-configs/releases/latest) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ![TokenRail AI API Шлюз — Тарифы и модели](assets/tokenrail-banner-ru.jpg)
 
 **[TokenRail](https://tokenrail.org)** — единая облачная AI API-платформа для разработчиков (120+ моделей в одном ключе, включая GPT-6.3-astra). Работает **напрямую из России без VPN**: типичный TCP RTT 43–48 ms из Москвы и СПб по замерам 28.12.2026 (HTTPS-запрос 124–147 ms), стриминг SSE без буферизации.
@@ -21,6 +23,32 @@
 | **OpenAI-совместимый** (Codex, Cursor, Cline, Roo Code, SillyTavern, OpenCode) | `https://tokenrail.org/v1` |
 | **Нативный Anthropic** (Claude Code CLI, Prompt Caching, Extended Thinking) | `https://tokenrail.org` *(без `/v1`)* |
 | **Нативный Google Gemini** (Gemini SDK `/v1beta`, Antigravity) | `https://tokenrail.org` |
+
+---
+
+## Быстрый старт
+
+1. Создайте API-ключ в консоли **https://tokenrail.org**.
+2. Клонируйте репозиторий и задайте ключ в переменной окружения:
+
+   ```bash
+   git clone https://github.com/huzhiyu484/tokenrail-configs.git
+   cd tokenrail-configs
+   export TOKENRAIL_API_KEY="sk-REPLACE_WITH_YOUR_TOKENRAIL_KEY"
+   ```
+
+3. Скопируйте подходящий шаблон в конфигурацию клиента:
+   - **Claude Code:** блок `env` из [`claude-code/settings.json`](claude-code/settings.json) в `~/.claude/settings.json`.
+   - **OpenAI Codex:** [`codex/config.toml`](codex/config.toml) в `~/.codex/config.toml`.
+   - **OpenCode:** [`opencode/opencode.json`](opencode/opencode.json) в конфигурацию OpenCode.
+   - **Cline / Roo Code / Cursor / SillyTavern:** инструкции в соответствующих каталогах ниже.
+4. Проверьте ключ и каталог моделей нейтральным аудитором:
+
+   ```bash
+   python3 tools/verify-gateway.py --base-url https://tokenrail.org --api-key "$TOKENRAIL_API_KEY"
+   ```
+
+> Никогда не коммитьте реальный ключ. Во всех файлах репозитория используются только заполнители.
 
 ---
 
@@ -50,4 +78,21 @@
 - [`cursor/README.md`](cursor/README.md) — подключение в Cursor IDE
 - [`opencode/opencode.json`](opencode/opencode.json) — конфиг OpenCode
 - [`sillytavern/TokenRail-AntiTruncation-Preset.json`](sillytavern/TokenRail-AntiTruncation-Preset.json) — анти-обрыв пресет для SillyTavern (`per-call` без переплаты за длинный контекст)
+- [`tools/verify-gateway.py`](tools/verify-gateway.py) — нейтральный аудитор без зависимостей: `/v1/models`, скрытое раздувание prompt-токенов, SSE TTFT и Anthropic Prompt Caching
 - [`benchmark/verify_cache_and_latency.py`](benchmark/verify_cache_and_latency.py) — открытый скрипт для проверки задержки, скорости стриминга и стоимости Prompt Caching (5% / 10%)
+
+---
+
+## Проверка и участие
+
+Перед отправкой pull request запустите локальную проверку репозитория:
+
+```bash
+python scripts/validate_repo.py
+```
+
+Правила участия описаны в [`CONTRIBUTING.md`](CONTRIBUTING.md), политика безопасности — в [`SECURITY.md`](SECURITY.md). Никогда не публикуйте реальный API-ключ в issue или pull request.
+
+## Лицензия
+
+MIT License. Подробности в [`LICENSE`](LICENSE).

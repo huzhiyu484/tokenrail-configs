@@ -1,0 +1,31 @@
+name: Client configuration request
+description: Suggest support for another developer client or workflow.
+title: "[Client] "
+labels: []
+body:
+  - type: input
+    id: client
+    attributes:
+      label: Client name and version
+      placeholder: e.g. Continue 1.x
+    validations:
+      required: true
+  - type: input
+    id: protocol
+    attributes:
+      label: API protocol
+      placeholder: OpenAI-compatible / Anthropic Messages / Gemini native
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case and required models
+      description: Explain which features need to work, such as streaming, tools, prompt caching, or long context.
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current workaround or reference
+      description: Link to the client's official configuration documentation if available.
