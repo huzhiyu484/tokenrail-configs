@@ -1,6 +1,6 @@
 # TokenRail — Готовые конфиги AI API для РФ без VPN (Claude Code, Codex, Cline, Cursor, SillyTavern)
 
-[![Validate configs](https://github.com/huzhiyu484/tokenrail-configs/actions/workflows/validate.yml/badge.svg)](https://github.com/huzhiyu484/tokenrail-configs/actions/workflows/validate.yml) [![Latest release](https://img.shields.io/github/v/release/huzhiyu484/tokenrail-configs)](https://github.com/huzhiyu484/tokenrail-configs/releases/latest) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Validate configs](https://github.com/huzhiyu484/tokenrail-configs/actions/workflows/validate.yml/badge.svg)](https://github.com/huzhiyu484/tokenrail-configs/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ![TokenRail AI API Шлюз — Тарифы и модели](assets/tokenrail-banner-ru.jpg)
 
