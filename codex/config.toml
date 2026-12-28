@@ -1,5 +1,5 @@
 model_provider = "tokenrail"
-model = "gpt-6.2-sol"
+model = "gpt-6.3-astra"
 model_reasoning_effort = "high"
 disable_response_storage = true
 

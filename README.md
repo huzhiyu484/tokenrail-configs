@@ -2,11 +2,12 @@
 
 ![TokenRail Unified AI API Gateway](assets/tokenrail-banner-en.jpg)
 
-Official ready-to-use configuration templates for **[TokenRail](https://tokenrail.org)** — Managed Cloud Developer AI Inference API Platform (OpenAI `/v1`, Anthropic `/v1/messages`, Google Gemini `/v1beta`, 113+ models).
+Official ready-to-use configuration templates for **[TokenRail](https://tokenrail.org)** — Managed Cloud Developer AI Inference API Platform (OpenAI `/v1`, Anthropic `/v1/messages`, Google Gemini `/v1beta`, 120+ models, GPT-6.3-astra).
 
 - **Website & Console:** https://tokenrail.org
 - **Full Documentation (6 Languages):** https://tokenrail.org/about
 - **Claude Code / Codex / Cline Guide:** https://tokenrail.org/guides/claude-code
+- **GPT-6.3-astra + OpenAI Codex Guide:** https://tokenrail.org/guides/gpt-6-3-codex
 - **SillyTavern Flat Per-Call Guide:** https://tokenrail.org/guides/sillytavern
 - **Ultra-Low-Cost Chinese Models (DeepSeek V4 / GLM 5.3–5.4 / MiniMax / Kimi):** https://tokenrail.org/guides/chinese-models
 - **Pay-As-You-Go API vs $200/mo Subscriptions (Honest Math):** https://tokenrail.org/guides/pay-as-you-go-vs-subscription
@@ -17,12 +18,12 @@ Official ready-to-use configuration templates for **[TokenRail](https://tokenrai
 
 ---
 
-## Verified Compute Tiers & Selling Points (113+ Models, One Key)
+## Verified Compute Tiers & Selling Points (120+ Models, One Key)
 
 | Tier (`group`) | Highlights & Models | Verified Pricing |
 |---|---|---|
-| **GPT-6.2 Economy (`gpt-plus` · `0.05x`)** | `gpt-6.2-sol`, `gpt-6.2-astra` | **`$0.10 / $0.50`** per 1M tokens |
-| **GPT-6.2 Fast (`gpt-pro` · `0.10x`)** | `gpt-6.2-sol` (server-side Fast ON) | **`$0.20 / $1.00`** per 1M tokens |
+| **GPT-6.3 Flagship Economy (`gpt-plus` · `0.05x`)** | `gpt-6.3-astra` (1.05M ctx, 5% cache), `gpt-6.2-sol`, `gpt-6.2-astra` | **`$0.40 / $2.00`** (6.3-astra) · **`$0.10 / $0.50`** (6.2-sol) per 1M tokens |
+| **GPT-6.3 Fast (`gpt-pro` · `0.10x`)** | `gpt-6.3-astra`, `gpt-6.2-sol` (server-side Fast ON) | **`$0.80 / $4.00`** (6.3-astra) · **`$0.20 / $1.00`** (6.2-sol) per 1M tokens |
 | **GPT UltraFast 8x (`gpt-ultrafast` · `0.25x`)** | Dedicated priority high-speed queue for coding & agents | Separate UltraFast tier (Fast built in) |
 | **Claude 5.5 Native (`claude-eco` `0.15x` / `pro` `0.22x` / `max` `0.55x`)** | `Sonnet 5.5`, `Opus 5.5`, `Fable 5.2` (`/v1/messages` + Prompt Caching + Thinking) | Sonnet **`$0.30/$1.50`**, Opus **`$0.60/$3.00`** / **`$0.88/$4.40`**, Fable **`$4.40/$22.00`** |
 | **Gemini 4 Per-Call (`per-call` · `0.50x`)** | `hydrogen`, `neon`, `carbon`, `carbon-antitrunc`, `argon` + `MiniMax-M3.1-Flash-percall` | **Flat `$0.006` / `$0.018`–`$0.032` per request** up to **1M context** (cost never grows with context length!) |
@@ -50,19 +51,20 @@ Official ready-to-use configuration templates for **[TokenRail](https://tokenrai
 ## Included Templates
 
 - [`claude-code/settings.json`](claude-code/settings.json) — Native Anthropic `/v1/messages` with Prompt Caching & Extended Thinking (`claude-sonnet-5-5`, `claude-opus-5-5`, `claude-fable-5-2`)
-- [`codex/config.toml`](codex/config.toml) — Native OpenAI `/v1/responses` for `@openai/codex` (`gpt-6.2-sol`, `gpt-6.2-astra`)
+- [`codex/config.toml`](codex/config.toml) — Native OpenAI `/v1/responses` for `@openai/codex` (defaults to `gpt-6.3-astra`; also `gpt-6.2-sol`, `gpt-6.2-astra`)
 - [`cline-roo-code/README.md`](cline-roo-code/README.md) — Native Anthropic & OpenAI-compatible setup for Cline & Roo Code in VS Code
 - [`cursor/README.md`](cursor/README.md) — Custom OpenAI Base URL setup for Cursor IDE
 - [`opencode/opencode.json`](opencode/opencode.json) — Dual OpenAI + Anthropic provider config for OpenCode
 - [`sillytavern/TokenRail-AntiTruncation-Preset.json`](sillytavern/TokenRail-AntiTruncation-Preset.json) — 1-click importable SillyTavern preset tuned for flat per-call long-context models (`gemini-4-carbon-antitrunc-percall`)
 - [`tools/verify-gateway.py`](tools/verify-gateway.py) — Zero-dependency neutral Python auditor to verify `/v1/models`, hidden prompt-token inflation, SSE TTFT, and Anthropic `/v1/messages` prompt caching on any gateway
-- [`README.ru.md`](README.ru.md) — Full Russian quick-start & pricing guide (94–130 ms from Russia without VPN)
+- [`benchmark/verify_cache_and_latency.py`](benchmark/verify_cache_and_latency.py) — Reproducible benchmark for network RTT/TLS latency, streaming TPS, and Prompt Caching 5% / 10% input billing verification
+- [`README.ru.md`](README.ru.md) — Full Russian quick-start & pricing guide (43–48 ms TCP RTT from Moscow/SPb, measured 2026-12-28)
 - **OpenRouter Comparison & Context Cost Calculator:** https://tokenrail.org/compare/openrouter
 
 ---
 
 ## Быстрый старт (RU)
 
-- Работает **без VPN из РФ** (94–130 ms из Москвы, SSE без буферизации).
-- Один API-ключ для 113 моделей (`GPT-6.2`, `Claude Opus 5.5 / Fable 5.2`, `Gemini 4 Carbon`, `Grok 4.7`, `DeepSeek V4`) с потокенным и фиксированным `per-call` биллингом.
+- Работает **без VPN из РФ** (типичный TCP RTT 43–48 ms из Москвы/СПб по замерам 28.12.2026; HTTPS-запрос 124–147 ms; SSE без буферизации).
+- Один API-ключ для 120+ моделей (`GPT-6.3-astra`, `GPT-6.2`, `Claude Opus 5.5 / Fable 5.2`, `Gemini 4 Carbon`, `Grok 4.7`, `DeepSeek V4`) с потокенным и фиксированным `per-call` биллингом.
 - Подробные инструкции по CC Switch, Claude Code, Codex, Antigravity, SillyTavern и генерации изображений: https://tokenrail.org/about

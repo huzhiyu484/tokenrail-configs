@@ -2,10 +2,11 @@
 
 ![TokenRail AI API Шлюз — Тарифы и модели](assets/tokenrail-banner-ru.jpg)
 
-**[TokenRail](https://tokenrail.org)** — единая облачная AI API-платформа для разработчиков (113+ моделей в одном ключе). Работает **напрямую из России без VPN** (подтверждённый пинг 94–130 ms из Москвы и СПб, стриминг SSE без буферизации).
+**[TokenRail](https://tokenrail.org)** — единая облачная AI API-платформа для разработчиков (120+ моделей в одном ключе, включая GPT-6.3-astra). Работает **напрямую из России без VPN**: типичный TCP RTT 43–48 ms из Москвы и СПб по замерам 28.12.2026 (HTTPS-запрос 124–147 ms), стриминг SSE без буферизации.
 
 - **Сайт и консоль:** https://tokenrail.org
 - **Руководство для РФ (RU):** https://tokenrail.org/guides/russia-api
+- **GPT-6.3-astra + OpenAI Codex:** https://tokenrail.org/guides/gpt-6-3-codex
 - **Полная документация (6 языков):** https://tokenrail.org/about
 - **Канал обновлений и статуса:** https://t.me/tokenrail_ai
 - **24/7 Авто-бот поддержки и оплаты РФ (EN / RU):** `@tokenrail_service_bot`
@@ -23,12 +24,12 @@
 
 ---
 
-## Все тарифы и ключевые преимущества (113+ моделей в одном ключе)
+## Все тарифы и ключевые преимущества (120+ моделей в одном ключе)
 
 | Уровень (`group`) | Модели и особенности | Актуальная стоимость |
 |---|---|---|
-| **GPT-6.2 Эконом (`gpt-plus` · `0.05x`)** | `gpt-6.2-sol`, `gpt-6.2-astra` | **`$0.10 / $0.50`** за 1M токенов |
-| **GPT-6.2 Fast (`gpt-pro` · `0.10x`)** | `gpt-6.2-sol` (серверный Fast уже включён) | **`$0.20 / $1.00`** за 1M токенов |
+| **GPT-6.3 Флагман Эконом (`gpt-plus` · `0.05x`)** | `gpt-6.3-astra` (1.05M контекст, 5% кэш), `gpt-6.2-sol`, `gpt-6.2-astra` | **`$0.40 / $2.00`** (6.3-astra) · **`$0.10 / $0.50`** (6.2-sol) за 1M токенов |
+| **GPT-6.3 Fast (`gpt-pro` · `0.10x`)** | `gpt-6.3-astra`, `gpt-6.2-sol` (серверный Fast уже включён) | **`$0.80 / $4.00`** (6.3-astra) · **`$0.20 / $1.00`** (6.2-sol) за 1M токенов |
 | **GPT UltraFast 8x (`gpt-ultrafast` · `0.25x`)** | Отдельная приоритетная сверхбыстрая очередь для кода и агентов | Отдельный UltraFast-тариф (`--fast` в клиенте не нужен) |
 | **Серия Claude 5.5 (`claude-eco` `0.15x` / `pro` `0.22x` / `max` `0.55x`)** | `Sonnet 5.5`, `Opus 5.5`, `Fable 5.2` (нативный `/v1/messages` + Prompt Caching + Extended Thinking) | Sonnet **`$0.30/$1.50`**, Opus **`$0.60/$3.00`** / **`$0.88/$4.40`**, Fable **`$4.40/$22.00`** |
 | **Gemini 4 Per-Call (`per-call` · `0.50x`)** | `hydrogen`, `neon`, `carbon`, `carbon-antitrunc`, `argon` + `MiniMax-M3.1-Flash-percall` (до 1M контекста!) | **Фикс `$0.006` / `$0.018`–`$0.032` за запрос** (цена НЕ растёт от длины контекста!) |
@@ -49,3 +50,4 @@
 - [`cursor/README.md`](cursor/README.md) — подключение в Cursor IDE
 - [`opencode/opencode.json`](opencode/opencode.json) — конфиг OpenCode
 - [`sillytavern/TokenRail-AntiTruncation-Preset.json`](sillytavern/TokenRail-AntiTruncation-Preset.json) — анти-обрыв пресет для SillyTavern (`per-call` без переплаты за длинный контекст)
+- [`benchmark/verify_cache_and_latency.py`](benchmark/verify_cache_and_latency.py) — открытый скрипт для проверки задержки, скорости стриминга и стоимости Prompt Caching (5% / 10%)

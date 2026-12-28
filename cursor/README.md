@@ -1,6 +1,6 @@
 # Cursor IDE Custom API Setup for TokenRail
 
-Use your own [TokenRail](https://tokenrail.org) key inside **Cursor** to access 113+ models without regional blocks or VPN overhead (94–130 ms directly from Russia).
+Use your own [TokenRail](https://tokenrail.org) key inside **Cursor** to access 120+ models without regional blocks or VPN overhead (43–48 ms TCP RTT directly from Moscow/SPb, measured 2026-12-28).
 
 ## Setup Steps
 
@@ -11,6 +11,7 @@ Use your own [TokenRail](https://tokenrail.org) key inside **Cursor** to access 
    https://tokenrail.org/v1
    ```
 4. Click **+ Add model** and add any TokenRail model ID:
+   - `gpt-6.3-astra`
    - `gpt-6.2-sol`
    - `claude-sonnet-5-5`
    - `claude-opus-5-5`

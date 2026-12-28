@@ -19,6 +19,7 @@ Run **Cline** or **Roo Code** in VS Code with native Anthropic prompt caching (`
 2. **Base URL:** `https://tokenrail.org/v1`
 3. **API Key:** your TokenRail key (`sk-...`)
 4. **Model ID:**
+   - `gpt-6.3-astra` (`$0.40 / $2.00` per 1M in `gpt-plus`; `$0.80 / $4.00` in `gpt-pro`, server-side Fast included)
    - `gpt-6.2-sol` (`$0.10 / $0.50` per 1M in `gpt-plus`; server-side Fast included in `gpt-pro`+)
    - `gemini-4-hydrogen-percall` (`$0.018` flat/req) or `gemini-4-carbon-percall` (`$0.028` flat/req, up to 1M context)
 

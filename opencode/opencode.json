@@ -9,6 +9,7 @@
         "setCacheKey": true
       },
       "models": {
+        "gpt-6.3-astra": { "name": "gpt-6.3-astra", "reasoning": true },
         "gpt-6.2-sol": { "name": "gpt-6.2-sol", "reasoning": true },
         "gpt-6.2-astra": { "name": "gpt-6.2-astra", "reasoning": true },
         "gemini-4-carbon": { "name": "gemini-4-carbon", "reasoning": true }
